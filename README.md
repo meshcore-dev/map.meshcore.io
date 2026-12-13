@@ -33,3 +33,7 @@ All code is native ES modules in `src/`, loaded directly by the browser:
 * [msgpackr](https://github.com/kriszyp/msgpackr)
 * qr.js (ESM version by Horacio Gonzalez)
 * [Material icons](https://fonts.google.com/icons)
+
+## Underlying API questions
+
+If you have questions about backend api usage in your project, please contact me at recrof(a)gmail.com
